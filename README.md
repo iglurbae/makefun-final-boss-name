@@ -4,7 +4,11 @@
 [![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/iglurbae/makefun-final-boss-name/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
 [![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/iglurbae/makefun-final-boss-name/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
 
-A tiny program that writes one original final-boss name, "Ossuary of the Last Bell", to entry.txt for the make.fun Name the Final Boss bounty.
+A tiny program that writes one original final-boss name, "The Starving God", to entry.txt for the make.fun Name the Final Boss bounty.
+
+## The name
+
+A god is the largest thing a game world can hold — and this one is still eating. Not wrathful, not fallen: hungry. Every enemy before it was a course; the player is the last one on the plate. Three words, said aloud like a title card: THE STARVING GOD.
 
 ## Run it
 
